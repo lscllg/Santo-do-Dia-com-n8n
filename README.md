@@ -12,6 +12,8 @@ O workflow ([`workflow/santo-do-dia.json`](workflow/santo-do-dia.json)) tem 4 n�
 3. **IF**: confere se veio um santo; se a data não estiver na planilha, o fluxo para sem erro e sem mandar e-mail.
 4. **Gmail**: manda um e-mail em HTML com o nome do santo, a frase/oração e a data por extenso.
 
+![Fluxo do workflow no n8n](docs/fluxo-n8n.png)
+
 ## Estrutura da planilha
 
 | data  | santo               | frase                               |
